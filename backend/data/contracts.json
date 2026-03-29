@@ -1,0 +1,954 @@
+{
+  "company": "TechVenture Italia Srl",
+  "extraction_date": "2026-03-28",
+  "total_contracts": 19,
+  "total_revenue": 3511360,
+  "contracts": [
+    {
+      "id": "CTR-001",
+      "client": "Acme SpA",
+      "client_sector": "Manufacturing",
+      "type": "SaaS Enterprise",
+      "product": "CloudERP Pro",
+      "category": "Software",
+      "value_annual": 450000,
+      "total_value": 1350000,
+      "currency": "EUR",
+      "start_date": "2024-04-15",
+      "end_date": "2026-04-15",
+      "duration_months": 24,
+      "auto_renewal": false,
+      "discount_percent": 10,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 7,
+      "sla": {
+        "uptime": "99.9%",
+        "response_time_hours": 4,
+        "penalty_percent": 5
+      },
+      "clauses": [
+        {
+          "type": "SLA Penalty",
+          "description": "Penale del 5% sul canone mensile per ogni ora di downtime oltre le 4 ore cumulative mensili",
+          "risk_level": "high",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Data Residency",
+          "description": "I dati devono risiedere esclusivamente su server localizzati in territorio UE",
+          "risk_level": "medium",
+          "risk_area": "legal"
+        }
+      ],
+      "notes": "Cliente strategico. Contratto in scadenza tra 19 giorni. Necessario avviare negoziazione rinnovo."
+    },
+    {
+      "id": "CTR-002",
+      "client": "Beta Srl",
+      "client_sector": "Retail",
+      "type": "Fornitura Hardware",
+      "product": "Server & Networking",
+      "category": "Hardware",
+      "value_annual": 280000,
+      "total_value": 280000,
+      "currency": "EUR",
+      "start_date": "2025-06-01",
+      "end_date": "2026-05-31",
+      "duration_months": 12,
+      "auto_renewal": false,
+      "discount_percent": 35,
+      "standard_discount": 12,
+      "payment_terms_days": 60,
+      "status": "active",
+      "risk_score": 6,
+      "sla": null,
+      "clauses": [
+        {
+          "type": "Sconto Non Standard",
+          "description": "Sconto del 35% applicato rispetto al listino standard, ben oltre la media aziendale del 12%",
+          "risk_level": "high",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Termini di Pagamento Estesi",
+          "description": "Pagamento a 60 giorni rispetto allo standard di 30 giorni",
+          "risk_level": "medium",
+          "risk_area": "financial"
+        }
+      ],
+      "notes": "Sconto anomalo concesso dal precedente account manager. Da rinegoziare al rinnovo."
+    },
+    {
+      "id": "CTR-003",
+      "client": "Gamma Industries",
+      "client_sector": "Automotive",
+      "type": "Consulenza Strategica",
+      "product": "Digital Transformation",
+      "category": "Consulting",
+      "value_annual": 600000,
+      "total_value": 1200000,
+      "currency": "EUR",
+      "start_date": "2025-01-01",
+      "end_date": "2026-12-31",
+      "duration_months": 24,
+      "auto_renewal": true,
+      "discount_percent": 8,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 3,
+      "sla": {
+        "uptime": null,
+        "response_time_hours": 24,
+        "penalty_percent": 2
+      },
+      "clauses": [
+        {
+          "type": "Rinnovo Automatico",
+          "description": "Il contratto si rinnova automaticamente per 12 mesi salvo disdetta con 90 giorni di preavviso",
+          "risk_level": "low",
+          "risk_area": "operational"
+        }
+      ],
+      "notes": "Cliente top, relazione pluriennale. Secondo contratto attivo (vedi CTR-004)."
+    },
+    {
+      "id": "CTR-004",
+      "client": "Gamma Industries",
+      "client_sector": "Automotive",
+      "type": "Licenze Software",
+      "product": "AnalyticsPro Suite",
+      "category": "Software",
+      "value_annual": 180000,
+      "total_value": 540000,
+      "currency": "EUR",
+      "start_date": "2024-07-01",
+      "end_date": "2027-06-30",
+      "duration_months": 36,
+      "auto_renewal": true,
+      "discount_percent": 15,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 2,
+      "sla": {
+        "uptime": "99.5%",
+        "response_time_hours": 8,
+        "penalty_percent": 1
+      },
+      "clauses": [
+        {
+          "type": "Volume Discount",
+          "description": "Sconto del 15% legato all'acquisto combinato con il contratto di consulenza CTR-003",
+          "risk_level": "low",
+          "risk_area": "financial"
+        }
+      ],
+      "notes": "Bundled con CTR-003. Sconto leggermente sopra standard ma giustificato da volume."
+    },
+    {
+      "id": "CTR-005",
+      "client": "Delta Corp",
+      "client_sector": "Finance",
+      "type": "Licenze Software",
+      "product": "SecureVault Platform",
+      "category": "Software",
+      "value_annual": 200000,
+      "total_value": 400000,
+      "currency": "EUR",
+      "start_date": "2025-01-01",
+      "end_date": "2026-12-31",
+      "duration_months": 24,
+      "auto_renewal": false,
+      "discount_percent": 42,
+      "standard_discount": 12,
+      "payment_terms_days": 45,
+      "status": "active",
+      "risk_score": 8,
+      "sla": {
+        "uptime": "99.99%",
+        "response_time_hours": 1,
+        "penalty_percent": 8
+      },
+      "clauses": [
+        {
+          "type": "Sconto Critico",
+          "description": "Sconto del 42% sul listino, il più alto in portafoglio. Margine operativo quasi azzerato",
+          "risk_level": "critical",
+          "risk_area": "financial"
+        },
+        {
+          "type": "SLA Estremo",
+          "description": "SLA al 99.99% con penale dell'8% per ogni 0.01% di downtime. Rischio finanziario elevato",
+          "risk_level": "critical",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Audit Rights",
+          "description": "Il cliente ha diritto a 2 audit annuali senza preavviso sui sistemi e processi del fornitore",
+          "risk_level": "high",
+          "risk_area": "operational"
+        }
+      ],
+      "notes": "ALERT: Sconto outlier al 42%. SLA al 99.99% con penali pesanti. Rivedere margini urgentemente."
+    },
+    {
+      "id": "CTR-006",
+      "client": "Epsilon Tech",
+      "client_sector": "Technology",
+      "type": "Manutenzione",
+      "product": "Server Maintenance",
+      "category": "Services",
+      "value_annual": 150000,
+      "total_value": 300000,
+      "currency": "EUR",
+      "start_date": "2024-03-01",
+      "end_date": "2026-02-28",
+      "duration_months": 24,
+      "auto_renewal": false,
+      "discount_percent": 5,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "expired",
+      "risk_score": 9,
+      "sla": {
+        "uptime": null,
+        "response_time_hours": 2,
+        "penalty_percent": 3
+      },
+      "clauses": [
+        {
+          "type": "Esclusiva Territoriale",
+          "description": "Clausola di esclusiva sul territorio del Nord Italia per servizi di manutenzione hardware",
+          "risk_level": "high",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Non-Compete",
+          "description": "Divieto di fornire servizi analoghi ai competitor diretti di Epsilon per 12 mesi post-contratto",
+          "risk_level": "high",
+          "risk_area": "legal"
+        }
+      ],
+      "notes": "CONTRATTO SCADUTO il 28/02/2026. Il cliente continua a richiedere servizi. Urgente formalizzare rinnovo o chiusura."
+    },
+    {
+      "id": "CTR-007",
+      "client": "Zeta Digital",
+      "client_sector": "Media",
+      "type": "Cloud Services",
+      "product": "CloudScale Infrastructure",
+      "category": "Cloud",
+      "value_annual": 380000,
+      "total_value": 760000,
+      "currency": "EUR",
+      "start_date": "2025-04-01",
+      "end_date": "2026-09-30",
+      "duration_months": 18,
+      "auto_renewal": false,
+      "discount_percent": 18,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 7,
+      "sla": {
+        "uptime": "99.95%",
+        "response_time_hours": 2,
+        "penalty_percent": 4
+      },
+      "clauses": [
+        {
+          "type": "Clausola di Esclusiva",
+          "description": "Il fornitore non può offrire servizi cloud analoghi ad altre aziende media nel territorio italiano",
+          "risk_level": "critical",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Lock-in Tecnologico",
+          "description": "Migrazione obbligatoria su stack proprietario con costi di uscita pari al 25% del valore contrattuale",
+          "risk_level": "high",
+          "risk_area": "operational"
+        }
+      ],
+      "notes": "Clausola di esclusiva molto restrittiva. Il lock-in tecnologico limita la flessibilità futura."
+    },
+    {
+      "id": "CTR-008",
+      "client": "Eta Group",
+      "client_sector": "Education",
+      "type": "Formazione",
+      "product": "Academy Digital Skills",
+      "category": "Training",
+      "value_annual": 90000,
+      "total_value": 90000,
+      "currency": "EUR",
+      "start_date": "2026-01-15",
+      "end_date": "2027-01-14",
+      "duration_months": 12,
+      "auto_renewal": true,
+      "discount_percent": 20,
+      "standard_discount": 12,
+      "payment_terms_days": 60,
+      "status": "active",
+      "risk_score": 4,
+      "sla": null,
+      "clauses": [
+        {
+          "type": "Rinnovo Automatico",
+          "description": "Rinnovo automatico annuale salvo disdetta con 60 giorni di anticipo",
+          "risk_level": "low",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Proprietà Intellettuale",
+          "description": "I materiali formativi prodotti restano di proprietà esclusiva del fornitore",
+          "risk_level": "low",
+          "risk_area": "legal"
+        }
+      ],
+      "notes": "Contratto a basso rischio con rinnovo automatico. Sconto leggermente elevato."
+    },
+    {
+      "id": "CTR-009",
+      "client": "Theta Solutions",
+      "client_sector": "Consulting",
+      "type": "Outsourcing IT",
+      "product": "Managed IT Services",
+      "category": "Services",
+      "value_annual": 520000,
+      "total_value": 1560000,
+      "currency": "EUR",
+      "start_date": "2024-11-01",
+      "end_date": "2026-11-30",
+      "duration_months": 36,
+      "auto_renewal": false,
+      "discount_percent": 12,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 6,
+      "sla": {
+        "uptime": "99.9%",
+        "response_time_hours": 4,
+        "penalty_percent": 3
+      },
+      "clauses": [
+        {
+          "type": "Penale di Rescissione",
+          "description": "In caso di rescissione anticipata, penale pari al 10% del valore residuo del contratto",
+          "risk_level": "high",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Minimum Commitment",
+          "description": "Obbligo di consumo minimo di €40.000/mese indipendentemente dall'utilizzo effettivo",
+          "risk_level": "medium",
+          "risk_area": "financial"
+        }
+      ],
+      "notes": "Penale di rescissione significativa. Il minimum commitment vincola budget anche in caso di sottoutilizzo."
+    },
+    {
+      "id": "CTR-010",
+      "client": "Iota Pharma",
+      "client_sector": "Healthcare",
+      "type": "Sviluppo Custom",
+      "product": "Clinical Data Platform",
+      "category": "Software",
+      "value_annual": 320000,
+      "total_value": 640000,
+      "currency": "EUR",
+      "start_date": "2025-09-01",
+      "end_date": "2027-08-31",
+      "duration_months": 24,
+      "auto_renewal": false,
+      "discount_percent": 5,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 5,
+      "sla": {
+        "uptime": "99.95%",
+        "response_time_hours": 2,
+        "penalty_percent": 3
+      },
+      "clauses": [
+        {
+          "type": "Compliance GDPR/MDR",
+          "description": "Obbligo di conformità a GDPR e Medical Device Regulation per tutto il trattamento dati",
+          "risk_level": "high",
+          "risk_area": "legal"
+        },
+        {
+          "type": "IP Sharing",
+          "description": "La proprietà intellettuale della piattaforma è condivisa 50/50 tra le parti",
+          "risk_level": "medium",
+          "risk_area": "legal"
+        }
+      ],
+      "notes": "Settore regolamentato. La compliance GDPR/MDR richiede investimenti continui. IP condivisa da valutare."
+    },
+    {
+      "id": "CTR-847",
+      "client": "TechVenture Italia Srl",
+      "client_sector": "Technology",
+      "type": "Cloud Services",
+      "product": "VHosting Enterprise Cloud",
+      "category": "Cloud",
+      "value_annual": 0,
+      "total_value": 0,
+      "currency": "EUR",
+      "start_date": "2026-03-09",
+      "end_date": "2027-03-09",
+      "duration_months": 12,
+      "auto_renewal": true,
+      "discount_percent": 12,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 3,
+      "sla": {
+        "uptime": "99.9%",
+        "response_time_hours": 24,
+        "penalty_percent": 0
+      },
+      "clauses": [
+        {
+          "type": "SLA Penalty",
+          "description": "Il fornitore garantisce un uptime del 99.9% ma non sono previste penali in caso di mancato raggiungimento",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Rinnovo Automatico",
+          "description": "Il contratto si rinnova automaticamente per 12 mesi se non disdetto con 15-21 giorni di preavviso",
+          "risk_level": "low",
+          "risk_area": "operational"
+        }
+      ],
+      "notes": "Contratto standard di servizi cloud con SLA e condizioni di mercato. Rischio complessivo contenuto grazie alla presenza di adeguate certificazioni di sicurezza e misure tecniche."
+    },
+    {
+      "id": "CTR-847",
+      "client": "Alfa Manufacturing S.r.l.",
+      "client_sector": "Manufacturing",
+      "type": "SaaS Enterprise",
+      "product": "NexusERP v4.2",
+      "category": "Software",
+      "value_annual": 141360,
+      "total_value": 424080,
+      "currency": "EUR",
+      "start_date": "2022-05-01",
+      "end_date": "2025-04-30",
+      "duration_months": 36,
+      "auto_renewal": false,
+      "discount_percent": 24,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "expired",
+      "risk_score": 7,
+      "sla": {
+        "uptime": "99.9%",
+        "response_time_hours": 1,
+        "penalty_percent": 20
+      },
+      "clauses": [
+        {
+          "type": "Sconto Anomalo",
+          "description": "Sconto del 24% applicato è superiore alla policy standard del 15%",
+          "risk_level": "high",
+          "risk_area": "financial"
+        },
+        {
+          "type": "SLA Penalty",
+          "description": "Penali SLA cumulative fino al 20% del canone annuo con trigger automatico",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Exit Clause",
+          "description": "Cliente può recedere con soli 30 giorni di preavviso senza penali",
+          "risk_level": "high",
+          "risk_area": "financial"
+        }
+      ],
+      "next_step_action": "Avviare negoziazione nuovo contratto con allineamento sconti a policy standard",
+      "notes": "Contratto ad alto rischio per lo sconto eccessivo e la facile exit clause. Necessario rivedere le condizioni commerciali nel prossimo rinnovo per allinearle agli standard aziendali."
+    },
+    {
+      "id": "CTR-247",
+      "client": "Ahoj",
+      "client_sector": "Consulting",
+      "type": "SaaS Enterprise",
+      "product": "Freader",
+      "category": "Software",
+      "value_annual": 28000,
+      "total_value": 56000,
+      "currency": "EUR",
+      "start_date": "2024-12-19",
+      "end_date": "2026-12-18",
+      "duration_months": 24,
+      "auto_renewal": true,
+      "discount_percent": 0,
+      "standard_discount": 0,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 6,
+      "sla": {
+        "uptime": "99.5%",
+        "response_time_hours": 4,
+        "penalty_percent": 5
+      },
+      "clauses": [
+        {
+          "type": "SLA Penalty",
+          "description": "Credito di servizio del 5% del Canone di Licenza trimestrale in caso di Uptime inferiore al 98%, cumulabile fino al 10% trimestrale. I crediti non si applicano al Corrispettivo Variabile.",
+          "risk_level": "low",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Rinnovo Automatico",
+          "description": "Rinnovo automatico biennale salvo disdetta con soli 12 giorni di preavviso — termine insolitamente breve per un contratto biennale.",
+          "risk_level": "high",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Data Retention Risk",
+          "description": "I Documenti e gli Output vengono cancellati in modo irreversibile dopo 20 giorni dalla loro creazione, senza possibilità di recupero successivo.",
+          "risk_level": "high",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Recesso Vincolato",
+          "description": "Il contratto non prevede clausola di recesso anticipato ad nutum. Il Cliente è vincolato al pagamento dei canoni per l'intera durata di 24 mesi salvo risoluzione per inadempimento.",
+          "risk_level": "high",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Limitazione Responsabilità",
+          "description": "La responsabilità totale del Fornitore è limitata al 20% dei canoni versati nell'anno precedente — tetto molto basso a tutela del Fornitore.",
+          "risk_level": "high",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Dati Vietati",
+          "description": "È espressamente vietato caricare categorie particolari di dati (ex art. 9 GDPR) e dati giudiziari (ex art. 10 GDPR) senza preventivo accordo scritto.",
+          "risk_level": "medium",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Verifica Output AI",
+          "description": "Il contratto trasferisce interamente al Cliente il rischio di errori derivanti dall'AI generativa. Il Fornitore non garantisce l'accuratezza degli output.",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        }
+      ],
+      "next_step_action": "Negoziare estensione data retention a 90 giorni, preavviso disdetta a 30 giorni e DPA separato prima di trattare dati sensibili.",
+      "notes": "Canone fisso trimestrale di €7.000 (€28.000/anno), più costo variabile a consumo oltre 1.000 pagine/mese. Rischio principale: recesso impossibile prima dei 24 mesi e cancellazione irreversibile dati dopo 20 giorni."
+    },
+    {
+      "id": "CTR-042",
+      "client": "Hej",
+      "client_sector": "Technology",
+      "type": "SaaS Enterprise",
+      "product": "Freader",
+      "category": "Software",
+      "value_annual": 20000,
+      "total_value": 20000,
+      "currency": "EUR",
+      "start_date": "2025-08-07",
+      "end_date": "2026-08-07",
+      "duration_months": 12,
+      "auto_renewal": true,
+      "discount_percent": 0,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 5,
+      "sla": {
+        "uptime": "99.5%",
+        "response_time_hours": 4,
+        "penalty_percent": 7
+      },
+      "clauses": [
+        {
+          "type": "SLA Penalty",
+          "description": "Penale per downtime inferiore al 98% trimestrale: credito di servizio pari al 7% del Canone di Licenza trimestrale (€5.000), con tetto massimo del 10% del canone trimestrale cumulato con altri SLA.",
+          "risk_level": "medium",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Rinnovo Automatico",
+          "description": "Rinnovo automatico per periodi di 12 mesi salvo disdetta con preavviso scritto di almeno 30 giorni.",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Data Retention Risk",
+          "description": "I Documenti e i Dati di Output sono conservati per soli 20 giorni dalla data di elaborazione, con cancellazione irreversibile e definitiva.",
+          "risk_level": "high",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Limitazione Responsabilità",
+          "description": "Responsabilità complessiva del Fornitore limitata al 20% dei Canoni di Licenza corrisposti nell’anno solare precedente (max €1.000 nel primo anno, essendo il canone fisso trimestrale €5.000).",
+          "risk_level": "high",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Dati Vietati",
+          "description": "Divieto esplicito di caricare dati sensibili ai sensi degli artt. 9 e 10 GDPR (es. dati razziali, politici, sanitari, biometrici, condanne penali), salvo accordo scritto e DPA specifico.",
+          "risk_level": "medium",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Verifica Output AI",
+          "description": "Il Cliente è esclusivamente responsabile della verifica e validazione dei Dati di Output generati da componenti di AI generativa prima di qualsiasi utilizzo in processi decisionali, legali, contabili o di compliance.",
+          "risk_level": "high",
+          "risk_area": "operational"
+        }
+      ],
+      "next_step_action": "Verificare la fattibilità di un accordo di DPA con clausole di retention estesa e valutare l’impatto operativo della clausola di responsabilità al 20%.",
+      "notes": "Canone fisso trimestrale di €5.000 (€20.000 annui), più corrispettivo variabile a consumo (franchigia 1.000 pagine/mese, poi €0,20/€0,18/€0,14 per pagina). Nessun sconto applicato, nonostante lo sconto standard del 12% sia previsto."
+    },
+    {
+      "id": "CTR-042",
+      "client": "Ola",
+      "client_sector": "Technology",
+      "type": "SaaS Enterprise",
+      "product": "Freader",
+      "category": "Software",
+      "value_annual": 40000,
+      "total_value": 40000,
+      "currency": "EUR",
+      "start_date": "2025-04-14",
+      "end_date": "2026-04-14",
+      "duration_months": 12,
+      "auto_renewal": true,
+      "discount_percent": 0,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 5,
+      "sla": {
+        "uptime": "99.5%",
+        "response_time_hours": 4,
+        "penalty_percent": 7
+      },
+      "clauses": [
+        {
+          "type": "Recesso Vincolato",
+          "description": "Il contratto ha durata iniziale di 12 mesi e si rinnova automaticamente per periodi di 12 mesi salvo disdetta con preavviso scritto di almeno 30 giorni; non è previsto recesso anticipato unilaterale prima della scadenza naturale.",
+          "risk_level": "high",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Data Retention Risk",
+          "description": "I Documenti e i Dati di Output sono conservati per soli 20 giorni dalla data di elaborazione, dopodiché vengono cancellati in via irreversibile e definitiva, senza possibilità di recupero.",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Limitazione Responsabilità",
+          "description": "La responsabilità complessiva del Fornitore non può eccedere il 20% del totale dei Canoni di Licenza corrisposti nel corso dell’anno solare precedente all’evento dannoso.",
+          "risk_level": "medium",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Dati Vietati",
+          "description": "Il Cliente è tenuto a non caricare dati sensibili o particolari ai sensi degli artt. 9 e 10 GDPR, salvo accordo scritto e DPA specifico.",
+          "risk_level": "low",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Verifica Output AI",
+          "description": "Il Cliente rimane esclusivamente responsabile della verifica e validazione dei Dati di Output prima del loro utilizzo in processi decisionali, legali, contabili, regolamentari o di compliance.",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        }
+      ],
+      "next_step_action": "Valutare l’impatto della clausola di rinnovo automatico con preavviso breve e verificare la fattibilità di una clausola di recesso anticipato con penale contenuta.",
+      "notes": "Canone fisso trimestrale di €10.000 (€40.000 annui), con corrispettivo variabile a consumo (franchigia 1.000 pagine/mese). Nessuno sconto applicato, al di sotto della standard 12%."
+    },
+    {
+      "id": "CTR-042",
+      "client": "Sveiki",
+      "client_sector": "Consulting",
+      "type": "SaaS Enterprise",
+      "product": "Freader",
+      "category": "Software",
+      "value_annual": 28000,
+      "total_value": 42000,
+      "currency": "EUR",
+      "start_date": "2025-02-05",
+      "end_date": "2026-08-04",
+      "duration_months": 18,
+      "auto_renewal": true,
+      "discount_percent": 0,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 5,
+      "sla": {
+        "uptime": "99.5%",
+        "response_time_hours": 4,
+        "penalty_percent": 9
+      },
+      "clauses": [
+        {
+          "type": "SLA Penalty",
+          "description": "Penale per downtime inferiore al 98%: credito di servizio pari al 9% del canone trimestrale (€630), cumulabile con altri crediti fino al 12% del canone trimestrale.",
+          "risk_level": "low",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Rinnovo Automatico",
+          "description": "Rinnovo automatico per periodi di 18 mesi salvo disdetta con preavviso di 90 giorni.",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Data Retention Risk",
+          "description": "I documenti e i dati di output sono conservati solo 20 giorni dalla data di elaborazione, con cancellazione irreversibile e definitiva.",
+          "risk_level": "high",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Limitazione Responsabilità",
+          "description": "Responsabilità complessiva del fornitore limitata al 20% dei canoni di licenza corrisposti nell’anno solare precedente l’evento dannoso.",
+          "risk_level": "medium",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Dati Vietati",
+          "description": "Divieto esplicito di caricare dati sensibili ai sensi degli artt. 9 e 10 GDPR, salvo accordo scritto e DPA specifico.",
+          "risk_level": "low",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Verifica Output AI",
+          "description": "Il Cliente è esclusivamente responsabile della verifica e validazione dei dati di output generati da componenti di AI generativa prima dell’uso in processi decisionali, legali, contabili o di compliance.",
+          "risk_level": "high",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Lock-in Tecnologico",
+          "description": "Hosting su Microsoft Azure - West Europe con dipendenza infrastrutturale non contrattualmente reversibile senza interruzione del servizio.",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        }
+      ],
+      "next_step_action": "Verificare con il cliente la fattibilità di una clausola di recesso anticipato e implementare procedure di backup esterno per i dati critici.",
+      "notes": "Canone fisso trimestrale di €7.000 (€28.000 annui), con corrispettivo variabile a consumo non incluso nel valore annuo. Nessun sconto applicato, al di sotto della scontistica standard del 12%."
+    },
+    {
+      "id": "CTR-042",
+      "client": "Dobrý den",
+      "client_sector": "Consulting",
+      "type": "SaaS Enterprise",
+      "product": "Freader",
+      "category": "Software",
+      "value_annual": 28000,
+      "total_value": 56000,
+      "currency": "EUR",
+      "start_date": "2024-04-04",
+      "end_date": "2026-04-04",
+      "duration_months": 24,
+      "auto_renewal": true,
+      "discount_percent": 0,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 5,
+      "sla": {
+        "uptime": "99.5%",
+        "response_time_hours": 4,
+        "penalty_percent": 5
+      },
+      "clauses": [
+        {
+          "type": "Rinnovo Automatico",
+          "description": "Il contratto si rinnova automaticamente per periodi di 24 mesi salvo disdetta con preavviso scritto di almeno 30 giorni (art. 23.2).",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Data Retention Risk",
+          "description": "I documenti e i dati di output sono conservati solo 20 giorni dalla data di elaborazione e poi cancellati in via irreversibile (art. 10.1-10.2).",
+          "risk_level": "high",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Limitazione Responsabilità",
+          "description": "La responsabilità complessiva del fornitore non può eccedere il 20% dei Canoni di Licenza corrisposti nell’anno solare precedente (art. 22.3).",
+          "risk_level": "medium",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Dati Vietati",
+          "description": "Il Cliente è tenuto a non caricare dati sensibili ai sensi degli artt. 9 e 10 GDPR, salvo accordo scritto e DPA (art. 15.1-15.2).",
+          "risk_level": "low",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Verifica Output AI",
+          "description": "Il Cliente rimane esclusivamente responsabile della verifica e validazione dei dati di output AI generativa prima dell’uso in processi decisionali, legali, contabili, ecc. (art. 16.2).",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        }
+      ],
+      "next_step_action": "Verificare la fattibilità di un DPA completo e valutare l’impatto operativo della retention di soli 20 giorni sui flussi di archiviazione interna.",
+      "notes": "Canone fisso trimestrale di €7.000 (€28.000 annui), con corrispettivo variabile a consumo (franchigia 1.000 pagine/mese, poi €0.15/€0.12/€0.10 a seconda dello scaglione). Il valore totale contrattuale è €56.000 per 24 mesi, escluse spese variabili."
+    },
+    {
+      "id": "CTR-042",
+      "client": "Szia",
+      "client_sector": "Consulting",
+      "type": "SaaS Enterprise",
+      "product": "Freader",
+      "category": "Software",
+      "value_annual": 28000,
+      "total_value": 51333.33,
+      "currency": "EUR",
+      "start_date": "2025-06-06",
+      "end_date": "2027-04-05",
+      "duration_months": 22,
+      "auto_renewal": true,
+      "discount_percent": 0,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 5,
+      "sla": {
+        "uptime": "99.5%",
+        "response_time_hours": 4,
+        "penalty_percent": 5
+      },
+      "clauses": [
+        {
+          "type": "SLA Penalty",
+          "description": "Penale per downtime inferiore al 98% trimestrale: credito di servizio pari al 5% del canone trimestrale, cumulabile fino al 12% del canone trimestrale (art. 6.3, 8.2).",
+          "risk_level": "medium",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Rinnovo Automatico",
+          "description": "Rinnovo automatico per periodi di 22 mesi salvo disdetta con 30 giorni di preavviso (art. 23.2).",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Data Retention Risk",
+          "description": "I documenti e i dati di output sono conservati solo 20 giorni dalla elaborazione e poi cancellati in modo irreversibile (art. 10.1-10.2).",
+          "risk_level": "high",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Limitazione Responsabilità",
+          "description": "Responsabilità complessiva del fornitore limitata al 20% dei canoni di licenza corrisposti nell’anno solare precedente (art. 22.3).",
+          "risk_level": "high",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Dati Vietati",
+          "description": "Divieto esplicito di caricare dati sensibili ai sensi degli artt. 9 e 10 GDPR senza accordo scritto preventivo (art. 15.1-15.2).",
+          "risk_level": "medium",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Verifica Output AI",
+          "description": "Il Cliente è esclusivamente responsabile della verifica e validazione dei dati di output AI generativa prima dell’uso in processi decisionali o legali (art. 16.2).",
+          "risk_level": "high",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Lock-in Tecnologico",
+          "description": "Hosting su Microsoft Azure West Europe e assenza di portabilità dei dati o di opzioni di migrazione esplicita (art. 11.1).",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        }
+      ],
+      "next_step_action": "Verificare con il cliente la fattibilità di un piano di backup esterno per i dati elaborati e valutare l’impatto della limitazione di responsabilità sul risk assessment interno.",
+      "notes": "Canone fisso trimestrale di €7.000 (€28.000 annui), più corrispettivo variabile a consumo (franchigia 1.000 pagine/mese, poi €0.16/€0.14/€0.13 per pagina). Totale contrattuale stimato €51.333,33 per 22 mesi, escluse potenziali spese variabili."
+    },
+    {
+      "id": "CTR-042",
+      "client": "Bok",
+      "client_sector": "Consulting",
+      "type": "SaaS Enterprise",
+      "product": "Freader",
+      "category": "Software",
+      "value_annual": 28000,
+      "total_value": 28000,
+      "currency": "EUR",
+      "start_date": "2025-05-06",
+      "end_date": "2026-05-06",
+      "duration_months": 12,
+      "auto_renewal": true,
+      "discount_percent": 0,
+      "standard_discount": 12,
+      "payment_terms_days": 30,
+      "status": "active",
+      "risk_score": 5,
+      "sla": {
+        "uptime": "99.5%",
+        "response_time_hours": 4,
+        "penalty_percent": 5
+      },
+      "clauses": [
+        {
+          "type": "Recesso Vincolato",
+          "description": "Il contratto ha durata iniziale di 12 mesi e si rinnova automaticamente per periodi di 12 mesi salvo disdetta con preavviso scritto di almeno 30 giorni; non è previsto recesso anticipato unilaterale prima della scadenza.",
+          "risk_level": "high",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Data Retention Risk",
+          "description": "I Documenti e i Dati di Output sono conservati per soli 20 giorni dalla data di elaborazione, dopodiché vengono cancellati in via irreversibile e definitiva, senza possibilità di recupero.",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        },
+        {
+          "type": "Limitazione Responsabilità",
+          "description": "La responsabilità complessiva del Fornitore non può eccedere il 20% del totale dei Canoni di Licenza corrisposti nel corso dell’anno solare precedente all’evento dannoso.",
+          "risk_level": "medium",
+          "risk_area": "financial"
+        },
+        {
+          "type": "Dati Vietati",
+          "description": "Il Cliente si impegna esplicitamente a non caricare dati sensibili o particolari ai sensi degli artt. 9 e 10 GDPR, salvo accordo scritto e DPA specifico.",
+          "risk_level": "low",
+          "risk_area": "legal"
+        },
+        {
+          "type": "Verifica Output AI",
+          "description": "Il Cliente rimane esclusivamente responsabile della verifica e validazione dei Dati di Output prima dell’uso in processi decisionali, legali, contabili, regolamentari o di compliance, anche se generati da componenti di AI.",
+          "risk_level": "medium",
+          "risk_area": "operational"
+        }
+      ],
+      "next_step_action": "Verificare la fattibilità di un piano di migrazione entro 12 mesi e implementare procedure di backup esterno dei dati criticamente importanti.",
+      "notes": "Canone fisso trimestrale di €7.000 (€28.000 annui), con corrispettivo variabile a consumo non incluso nel valore annuo. Nessuno sconto applicato, al di sotto della standard 12%."
+    }
+  ],
+  "revenue_by_year": {
+    "2024": 1356000,
+    "2025": 1924000,
+    "2026": 90000,
+    "2022": 141360
+  },
+  "revenue_by_category": {
+    "Software": 1491360,
+    "Hardware": 280000,
+    "Consulting": 600000,
+    "Services": 670000,
+    "Cloud": 380000,
+    "Training": 90000
+  },
+  "last_uploaded": {
+    "id": "CTR-042",
+    "client": "Bok"
+  }
+}
